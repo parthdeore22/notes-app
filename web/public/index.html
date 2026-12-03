@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Notes App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Notes</h1>
+    <form id="note-form">
+      <label for="note-input" class="sr-only">New note</label>
+      <input id="note-input" type="text" maxlength="500"
+             placeholder="Write a note..." autocomplete="off" required>
+      <button type="submit">Add</button>
+    </form>
+    <p id="status" role="status"></p>
+    <ul id="notes"></ul>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
