@@ -1,0 +1,24 @@
+# Dependencies (re-created by npm install)
+node_modules/
+
+# Secrets - NEVER commit these
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.ppk
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS and editor files
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/
+
+# Build output
+dist/
+coverage/
